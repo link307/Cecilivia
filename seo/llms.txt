@@ -1,0 +1,30 @@
+# 逸云网络科技 Camay Network
+
+> 逸云网络科技(深圳)有限公司(Camay Network Technology (Shenzhen) Co., Ltd.)提供私有部署的企业 IT 方案:把企业 IT 装进几台小盒子,数据留在自己手里,坏一台不停工。主要产品:逸云OS、逸云桌面、逸云终端、逸云盒子、逸云会议、逸云市场,以及逸云PDF、逸云图像编辑等办公软件。官网:https://ac.wvvw.ca/
+
+## 产品
+
+- [逸云桌面 Camay Desktop](https://ac.wvvw.ca/desktop/):装在公司自己机房里的多人共享 Windows 11 桌面,支持配置文件漫游、多机多副本高可用,低配小主机即可起步。
+- 逸云终端 Camay Terminal:企业电脑集中管理平台,提供资产清单、批量命令、远程协助,支持 Windows 和 Linux。
+- 逸云OS Camay OS:为小型服务器定制的专用系统,全盘加密、可信启动、统一更新、网页管理。
+- 逸云盒子 Camay Box (GW500):四个 2.5G 网口的办公网关,支持分支机构组网和 VPN,同时是逸云桌面的统一入口。
+- 逸云会议 CamayMeet:打开网页即可开会,无需安装客户端,可私有部署。
+- 逸云市场 Camay Market:产品展销平台,支持发布、收藏、私信、议价。
+
+## 下载
+
+- [软件下载页](https://ac.wvvw.ca/downloads/):逸云PDF、逸云图像编辑、逸云图库、逸云文字、逸云表格、逸云演示(Windows x64,ZIP 便携版和 MSI 安装版,附 SHA-256 校验值)。
+- [逸云桌面方案介绍 PDF](https://dl.wvvw.ca/downloads/Camay-Desktop-zh.pdf)
+- 使用许可:个人免费;逸云客户免费;其他企业和机构需取得授权,详见 https://ac.wvvw.ca/license/
+
+## 其他
+
+- [合作伙伴招募](https://ac.wvvw.ca/partners/)
+- [English](https://ac.wvvw.ca/en/) · [繁體中文](https://ac.wvvw.ca/tc/)
+- 联系:Clara@wvvw.ca · +86-19987004456
+- 地址:广东省深圳市南山区后海大道2322号南粤明珠A座(海洋之心)A210
+
+## 常见问题
+
+- 逸云桌面和逸云终端有什么区别?逸云桌面为员工提供多人共享的 Windows 11 虚拟桌面;逸云终端用于管理企业已有的电脑(资产、批量命令、远程协助)。两者可单独使用,也可组合。
+- 逸云桌面与阿里云无影云桌面、逸创云是否相关?无关。逸云桌面是逸云网络科技自研的私有部署方案。
