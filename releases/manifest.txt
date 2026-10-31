@@ -1,13 +1,24 @@
-# SHA-256 下载地址 (新增软件:在末尾追加一行即可)
-c2551d13710b9b4afafe1a1d2520afcf31cb14525664847d4619d0ae2a325f55 https://dl.wvvw.ca/software/pdf/CamayPDF-0.7.5-win64.zip
-689fc43ae97d4b77e19a95f452190bc877b65541a969656da63f07bec2ac2701 https://dl.wvvw.ca/software/pdf/CamayPDF-0.7.5-windows-x64.msi
+# SHA-256 下载地址
+98fac0b9f74dbde543514ab72e52821b257fb098c97b1060cabb1d20aa53916b https://dl.wvvw.ca/software/pdf/CamayPDF-Setup-0.7.8.exe
+f5fe49d99d825cd28e81e6930f0b0c582440335e63f7a19be69b26cb01b1c033 https://dl.wvvw.ca/software/pdf/CamayPDF-0.7.8-win64.zip
+d8f8b1fdadb1b5a21738fc68a3e54df3ab6a079e4a8d85f96e490f3247a0cb65 https://dl.wvvw.ca/software/pdf/CamayPDF-0.7.8-windows-x64.msi
+d9d833c8facae19779a644650cf940b4d03073c5ebab5503d992da54f0c6cd06 https://dl.wvvw.ca/software/pdf/CamayPDF-LanguagePack-0.7.8.zip
+df129df5623f3812510ebf6df364a809ac1c9df6b86fc58ae92b52d4c55dc74f https://dl.wvvw.ca/software/photo/CamayPhoto-Setup-0.9.2.exe
 a6187520346de44a4ac9751cecf700057bf21faf1cd304dc727ef1d59e885bc6 https://dl.wvvw.ca/software/photo/CamayPhoto-0.9.2-win64.zip
 dfeee5aaa9671b8fdf729e6df55e7b9e44fab5211a7caa6e6db7bd1c081ae696 https://dl.wvvw.ca/software/photo/CamayPhoto-0.9.2-windows-x64.msi
-b8deed2e32ea5aa5914ba5272323f5a2cd45615621098a3230d2ad5dabe4aaab https://dl.wvvw.ca/software/light/CamayLight-0.8.1-win64.zip
-a40ae35950a6a367b02c09f369fbc8f5494c2541ec576bffdaf1f3bf47a33831 https://dl.wvvw.ca/software/light/CamayLight-0.8.1-windows-x64.msi
+daf9f668c1a9cceb9a89b6297ed29c1486d7eb7416496303279c74447a65e02a https://dl.wvvw.ca/software/light/CamayLight-Setup-0.8.2.exe
+d2d2ee84cf3289c62e82f417fa00b175474d976b842e4cd1083fb38224b6fa02 https://dl.wvvw.ca/software/light/CamayLight-0.8.2-win64.zip
+806762a9d72400a536edeb0743b60609ae46b4a0b8a261e645b25fa597470e44 https://dl.wvvw.ca/software/light/CamayLight-0.8.2-windows-x64.msi
+0a40bccdc64cf87fe48b1645013baf68050202d22f22f266a028551abf6df074 https://dl.wvvw.ca/software/writer/CamayWriter-Setup-0.7.1.exe
 d0c604285cc6fd8c5e0a5420e56a47f8cd276b5540477af333f68434159c2f41 https://dl.wvvw.ca/software/writer/CamayWriter-0.7.1-win64.zip
 3d7320dba946398ffa1d8203eca1c6bc91756cd250ac64c2d978bb151c352ff7 https://dl.wvvw.ca/software/writer/CamayWriter-0.7.1-windows-x64.msi
+9cab9a968f82f9350a6b0c831f3053bb12b91d4fdc38a4e2d93482a0d74a5a01 https://dl.wvvw.ca/software/grid/CamayGrid-Setup-0.7.1.exe
 1fb46276c72920f8c5cf537d514a9056b0fa4debc37f8059c2aa5427e8a99a13 https://dl.wvvw.ca/software/grid/CamayGrid-0.7.1-win64.zip
 031491fd4958169a682907c954643435a11bead8ad87804586df4382e58d70ea https://dl.wvvw.ca/software/grid/CamayGrid-0.7.1-windows-x64.msi
+fa3a2002772a51653875ec1a75064351009df5eae1bd3e77d4656703631dccb5 https://dl.wvvw.ca/software/deck/CamayDeck-Setup-0.7.1.exe
 15173ab785d43e7457a7a40189af723e66d1929252457146d8aeebd85cace1ef https://dl.wvvw.ca/software/deck/CamayDeck-0.7.1-win64.zip
 a67e9b2abf95b0d2b6378d810146365a5f19a66d6def60910be1462dcad750e0 https://dl.wvvw.ca/software/deck/CamayDeck-0.7.1-windows-x64.msi
+6755979371931e321af3cc6acdc230dd71c82f373122b12091ad2b25550d060b https://dl.wvvw.ca/software/nettools/CamayCloud-0.1.0-SingleFile.exe
+b8cdd580df1ee1ef2dde3fd0fc9460ffe1cb9d56d85264b0af440bbd4e706e3e https://dl.wvvw.ca/software/nettools/CamayCloud-Setup-0.1.0.exe
+60fd27d7382fadbcd2821d22765c1c68571d6271a73c9ffcdd4454db9800c0b0 https://dl.wvvw.ca/software/nettools/CamayCloud-0.1.0-win64.zip
+6dc0cea75a429d58c8e1c533dc3b583519eddafed77a168f68116f8ae3d993af https://dl.wvvw.ca/software/nettools/CamayCloud-0.1.0-windows-x64.msi
